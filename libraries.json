@@ -7464,5 +7464,46 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "System Design Interview",
+    "description": "Role-coloured building blocks for system design interviews and architecture sketches: clients, gateways, orchestrators, services, workers, database, cache, object store, queue, log, CDN, realtime gateway, boundaries, step markers, requirements/API cards, a Bad/Good/Great trade-off ladder, a decision card and a colour legend.",
+    "authors": [
+      {
+        "name": "Nainesh",
+        "github": "https://github.com/naineshmp",
+        "twitter": "",
+        "url": "https://github.com/naineshmp"
+      }
+    ],
+    "source": "naineshmp/system-design-interview.excalidrawlib",
+    "preview": "naineshmp/system-design-interview.jpg",
+    "created": "2026-11-29",
+    "updated": "2026-11-29",
+    "version": 2,
+    "itemNames": [
+      "Client",
+      "External system",
+      "API gateway / LB",
+      "Orchestrator / scheduler",
+      "Coordination / lock",
+      "Service",
+      "Workers ×N",
+      "Stream processor",
+      "Database",
+      "Cache",
+      "Object store",
+      "Queue",
+      "Log / stream / pub-sub",
+      "CDN",
+      "Realtime gateway",
+      "Boundary (region / cell / tenant)",
+      "Step markers 1-5",
+      "Requirements + estimates",
+      "Entities + API",
+      "Bad / Good / Great ladder",
+      "Decision",
+      "Legend"
+    ]
   }
 ]
