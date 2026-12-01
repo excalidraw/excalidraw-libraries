@@ -7464,5 +7464,27 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Unicode text inspection cards — PUNIPO",
+    "description": "Three standalone, grouped English reference cards for explaining invisible spacing, UTF-16 units versus code points versus grapheme clusters, and NFC versus NFKC normalization. All labels and shapes are editable: insert a card, then ungroup to adapt it. Original diagrams created with Codex by the authorized AI agent for PUNIPO, and offered under MIT. Bracketed spacing labels are explanatory markers; rendering and line breaking depend on context. Grapheme examples use extended grapheme clusters, not a count of visible glyphs.",
+    "authors": [
+      {
+        "name": "PUNIPO",
+        "github": "https://github.com/kanitabetakunai",
+        "twitter": "",
+        "url": "https://punipo.com"
+      }
+    ],
+    "source": "kanitabetakunai/unicode-text-inspection-cards-punipo.excalidrawlib",
+    "preview": "kanitabetakunai/unicode-text-inspection-cards-punipo.jpg",
+    "created": "2026-12-01",
+    "updated": "2026-12-01",
+    "version": 2,
+    "itemNames": [
+      "Invisible spacing: SPACE, NBSP and ZWSP",
+      "Counting text: UTF-16 units, code points and graphemes",
+      "Unicode normalization: NFC versus NFKC"
+    ]
   }
 ]
