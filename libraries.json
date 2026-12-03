@@ -7464,5 +7464,54 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Genogram Symbols (Open Genogram Notation)",
+    "description": "Core genogram symbols for family diagrams: people, index person, deceased, pregnancy and losses, partner lines (marriage, cohabitation, separation, divorce, affair), child lines (biological, adopted, foster, twins) and emotional relationship lines. Drawn to Open Genogram Notation 1.0 (CC BY 4.0, genogramai.com/notation).",
+    "authors": [
+      {
+        "name": "GenogramAI",
+        "url": "https://genogramai.com/notation",
+        "github": "https://github.com/GenogramAI"
+      }
+    ],
+    "source": "genogramai/open-genogram-notation.excalidrawlib",
+    "preview": "genogramai/open-genogram-notation.jpg",
+    "created": "2026-12-03",
+    "updated": "2026-12-03",
+    "version": 2,
+    "itemNames": [
+      "Male",
+      "Female",
+      "Unknown sex",
+      "Index person (male)",
+      "Index person (female)",
+      "Deceased (male)",
+      "Deceased (female)",
+      "Pregnancy",
+      "Miscarriage",
+      "Abortion",
+      "Marriage",
+      "Cohabitation",
+      "Engagement",
+      "Separation",
+      "Divorce",
+      "Affair",
+      "Biological child",
+      "Adopted child",
+      "Foster child",
+      "Fraternal twins",
+      "Identical twins",
+      "Harmony",
+      "Close",
+      "Fused",
+      "Distant",
+      "Conflict",
+      "Hostile",
+      "Cutoff",
+      "Cutoff repaired",
+      "Focused on",
+      "Abuse"
+    ]
   }
 ]
