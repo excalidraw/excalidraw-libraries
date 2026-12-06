@@ -1,0 +1,141 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "libraryItems": [
+    {
+      "id": "lib-aicrazy-1",
+      "status": "published",
+      "type": "excalidrawlib",
+      "version": 2,
+      "name": "ai-crazy AI Tools Directory",
+      "elements": [
+        {
+          "id": "el-rect-1",
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 220,
+          "height": 110,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "#e7f5ff",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [
+            "grp-aicrazy"
+          ],
+          "frameId": null,
+          "index": "a0",
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 1,
+          "versionNonce": 1,
+          "isDeleted": false,
+          "boundElements": [
+            {
+              "id": "el-text-1",
+              "type": "text"
+            }
+          ],
+          "updated": 1,
+          "link": null,
+          "locked": false,
+          "created": null
+        },
+        {
+          "id": "el-text-1",
+          "type": "text",
+          "x": 18,
+          "y": 38,
+          "width": 184,
+          "height": 35,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [
+            "grp-aicrazy"
+          ],
+          "frameId": null,
+          "index": "a1",
+          "roundness": null,
+          "seed": 2,
+          "version": 1,
+          "versionNonce": 2,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1,
+          "link": null,
+          "locked": false,
+          "text": "ai-crazy",
+          "fontSize": 28,
+          "fontFamily": 1,
+          "textAlign": "center",
+          "verticalAlign": "middle",
+          "baseline": 25,
+          "containerId": "el-rect-1",
+          "originalText": "ai-crazy",
+          "autoResize": true,
+          "lineHeight": 1.25,
+          "created": null,
+          "labelPosition": null,
+          "baseFontSize": null
+        },
+        {
+          "id": "el-text-2",
+          "type": "text",
+          "x": 18,
+          "y": 80,
+          "width": 184,
+          "height": 20,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 1,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [
+            "grp-aicrazy"
+          ],
+          "frameId": null,
+          "index": "a2",
+          "roundness": null,
+          "seed": 3,
+          "version": 1,
+          "versionNonce": 3,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1,
+          "link": null,
+          "locked": false,
+          "text": "AI tools directory",
+          "fontSize": 16,
+          "fontFamily": 1,
+          "textAlign": "center",
+          "verticalAlign": "middle",
+          "baseline": 14,
+          "containerId": null,
+          "originalText": "AI tools directory",
+          "autoResize": true,
+          "lineHeight": 1.25,
+          "created": null,
+          "labelPosition": null,
+          "baseFontSize": null
+        }
+      ],
+      "created": 1796578869932
+    }
+  ]
+}
