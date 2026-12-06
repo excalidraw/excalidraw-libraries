@@ -1,0 +1,192 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "libraryItems": [
+    {
+      "id": "cs-frame-1",
+      "status": "published",
+      "type": "excalidrawlib",
+      "version": 2,
+      "name": "CutSubject Rounded Frame",
+      "elements": [
+        {
+          "id": "csel-frame",
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 160,
+          "height": 100,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 2,
+          "versionNonce": 2103673611,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796575709650,
+          "link": null,
+          "locked": false,
+          "index": "a0",
+          "frameId": null,
+          "created": null
+        }
+      ],
+      "created": 1
+    },
+    {
+      "id": "cs-badge-1",
+      "status": "published",
+      "type": "excalidrawlib",
+      "version": 2,
+      "name": "CutSubject Cutout Badge",
+      "elements": [
+        {
+          "id": "csel-badge",
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 120,
+          "height": 60,
+          "angle": 0,
+          "strokeColor": "#1971c2",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 2,
+          "versionNonce": 517097253,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796575709650,
+          "link": null,
+          "locked": false,
+          "index": "a0",
+          "frameId": null,
+          "created": null
+        },
+        {
+          "id": "csel-badge2",
+          "type": "rectangle",
+          "x": 20,
+          "y": 20,
+          "width": 80,
+          "height": 20,
+          "angle": 0,
+          "strokeColor": "#1971c2",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 2,
+          "versionNonce": 599058859,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796575709650,
+          "link": null,
+          "locked": false,
+          "index": "a1",
+          "frameId": null,
+          "created": null
+        }
+      ],
+      "created": 2
+    },
+    {
+      "id": "cs-tile-1",
+      "status": "published",
+      "type": "excalidrawlib",
+      "version": 2,
+      "name": "CutSubject Upload Tile",
+      "elements": [
+        {
+          "id": "csel-tile",
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 140,
+          "height": 90,
+          "angle": 0,
+          "strokeColor": "#2f9e44",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 2,
+          "versionNonce": 1302862469,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796575709650,
+          "link": null,
+          "locked": false,
+          "index": "a0",
+          "frameId": null,
+          "created": null
+        },
+        {
+          "id": "csel-tile2",
+          "type": "rectangle",
+          "x": 10,
+          "y": 10,
+          "width": 120,
+          "height": 70,
+          "angle": 0,
+          "strokeColor": "#2f9e44",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "roundness": {
+            "type": 3
+          },
+          "seed": 1,
+          "version": 2,
+          "versionNonce": 1415609419,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796575709650,
+          "link": null,
+          "locked": false,
+          "index": "a1",
+          "frameId": null,
+          "created": null
+        }
+      ],
+      "created": 3
+    }
+  ]
+}
