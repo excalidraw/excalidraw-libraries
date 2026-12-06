@@ -1,0 +1,141 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "libraryItems": [
+    {
+      "id": "stylelooklab-tile",
+      "type": "rectangle",
+      "elements": [
+        {
+          "id": "t2pv59v1",
+          "type": "rectangle",
+          "x": 0,
+          "y": 0,
+          "width": 120,
+          "height": 80,
+          "angle": 0,
+          "strokeColor": "#0369a1",
+          "backgroundColor": "#e0f2fe",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "a0",
+          "roundness": {
+            "type": 3
+          },
+          "seed": 25779,
+          "version": 1,
+          "versionNonce": 33959,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796550794133,
+          "link": null,
+          "locked": false,
+          "created": null
+        }
+      ],
+      "created": 1796550794133,
+      "name": "Rounded Tile",
+      "status": "published"
+    },
+    {
+      "id": "stylelooklab-sun",
+      "type": "ellipse",
+      "elements": [
+        {
+          "id": "ow45xcv0",
+          "type": "ellipse",
+          "x": 0,
+          "y": 0,
+          "width": 90,
+          "height": 90,
+          "angle": 0,
+          "strokeColor": "#b45309",
+          "backgroundColor": "#fef3c7",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "a0",
+          "roundness": null,
+          "seed": 2569,
+          "version": 1,
+          "versionNonce": 8621,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796550794133,
+          "link": null,
+          "locked": false,
+          "created": null
+        }
+      ],
+      "created": 1796550794134,
+      "name": "Sun Circle",
+      "status": "published"
+    },
+    {
+      "id": "stylelooklab-arrow",
+      "type": "arrow",
+      "elements": [
+        {
+          "id": "nysday3h",
+          "type": "arrow",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 0,
+          "angle": 0,
+          "strokeColor": "#15803d",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "a0",
+          "roundness": null,
+          "seed": 49360,
+          "version": 1,
+          "versionNonce": 28931,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1796550794133,
+          "link": null,
+          "locked": false,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              100,
+              0
+            ]
+          ],
+          "lastCommittedPoint": [
+            100,
+            0
+          ],
+          "created": null,
+          "startBinding": null,
+          "endBinding": null,
+          "startArrowhead": null,
+          "endArrowhead": "arrow"
+        }
+      ],
+      "created": 1796550794135,
+      "name": "Arrow Marker",
+      "status": "published"
+    }
+  ]
+}
