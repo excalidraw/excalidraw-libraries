@@ -7464,5 +7464,33 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Event Storming",
+    "description": "Event Storming",
+    "authors": [
+      {
+        "name": "michaldy",
+        "github": "",
+        "twitter": "",
+        "url": ""
+      }
+    ],
+    "source": "michaldy/event-storming.excalidrawlib",
+    "preview": "michaldy/event-storming.jpg",
+    "created": "2026-12-08",
+    "updated": "2026-12-08",
+    "version": 2,
+    "itemNames": [
+      "Note",
+      "HotSpot",
+      "Aggregate",
+      "External System",
+      "Business Process",
+      "Read Model",
+      "Actor",
+      "Command",
+      "Domain Event"
+    ]
   }
 ]
