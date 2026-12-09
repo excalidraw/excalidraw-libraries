@@ -7464,5 +7464,44 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Architecture Kit: Components",
+    "description": "Design-system tiles for architecture diagrams: services, functions, containers, gateways, load balancers, CDN, DNS, firewall, identity, secrets, clients and users. Consistent 64px tiles, colour-coded by category with Excalidraw's own palette, editable labels. Glyphs derived from Lucide (ISC, (c) Lucide Icons and Contributors) and Feather (MIT, (c) Cole Bemis). Part of https://github.com/elielvalenca/excalidraw-architecture-kit",
+    "authors": [
+      {
+        "name": "elielvalenca",
+        "github": "https://github.com/elielvalenca",
+        "twitter": "",
+        "url": "https://github.com/elielvalenca/excalidraw-architecture-kit"
+      }
+    ],
+    "source": "elielvalenca/architecture-kit-components.excalidrawlib",
+    "preview": "elielvalenca/architecture-kit-components.jpg",
+    "created": "2026-12-09",
+    "updated": "2026-12-09",
+    "version": 2,
+    "itemNames": [
+      "Service",
+      "Microservices",
+      "Function",
+      "Container",
+      "Server / node",
+      "Worker / job",
+      "Scheduler",
+      "API gateway",
+      "Load balancer",
+      "CDN",
+      "DNS",
+      "Firewall",
+      "Identity / Auth",
+      "Secrets",
+      "Web app",
+      "Mobile app",
+      "User",
+      "External system",
+      "Notification",
+      "Observability"
+    ]
   }
 ]
