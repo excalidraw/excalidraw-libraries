@@ -7464,5 +7464,45 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Architecture Kit: Connectors & Annotations",
+    "description": "A connector vocabulary for architecture diagrams with a matching legend: sync call, async message, event, request/response, data stream, polling and server-sent events, plus boundaries (account, region, VPC, subnet, namespace, trust zone), step badges, notes, a diagram header and status pills. Part of https://github.com/elielvalenca/excalidraw-architecture-kit",
+    "authors": [
+      {
+        "name": "elielvalenca",
+        "github": "https://github.com/elielvalenca",
+        "twitter": "",
+        "url": "https://github.com/elielvalenca/excalidraw-architecture-kit"
+      }
+    ],
+    "source": "elielvalenca/architecture-kit-connectors-annotations.excalidrawlib",
+    "preview": "elielvalenca/architecture-kit-connectors-annotations.jpg",
+    "created": "2026-12-09",
+    "updated": "2026-12-09",
+    "version": 2,
+    "itemNames": [
+      "Sync call",
+      "Async message",
+      "Event / publish",
+      "Request / response",
+      "Data stream",
+      "Polling",
+      "Server-sent events",
+      "Boundary: Cloud account / project",
+      "Boundary: Region",
+      "Boundary: VPC / network",
+      "Boundary: Subnet",
+      "Boundary: Cluster / namespace",
+      "Boundary: Trust zone",
+      "Step badge",
+      "Note",
+      "Diagram header",
+      "Legend",
+      "Status: OK",
+      "Status: warning",
+      "Status: error",
+      "Tag"
+    ]
   }
 ]
