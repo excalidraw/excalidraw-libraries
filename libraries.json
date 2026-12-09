@@ -7464,5 +7464,46 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Architecture Kit: Data & Messaging",
+    "description": "Data stores and messaging building blocks for system design: databases, cache, object storage, warehouse, lake, queue, dead-letter queue, topic, event stream, event bus, CDC, transactional outbox and relay, ETL and schema registry. Same 64px tile system as the Components library. Glyphs derived from Lucide (ISC, (c) Lucide Icons and Contributors) and Feather (MIT, (c) Cole Bemis). Part of https://github.com/elielvalenca/excalidraw-architecture-kit",
+    "authors": [
+      {
+        "name": "elielvalenca",
+        "github": "https://github.com/elielvalenca",
+        "twitter": "",
+        "url": "https://github.com/elielvalenca/excalidraw-architecture-kit"
+      }
+    ],
+    "source": "elielvalenca/architecture-kit-data-messaging.excalidrawlib",
+    "preview": "elielvalenca/architecture-kit-data-messaging.jpg",
+    "created": "2026-12-09",
+    "updated": "2026-12-09",
+    "version": 2,
+    "itemNames": [
+      "Database",
+      "Document DB",
+      "Key-value store",
+      "Cache",
+      "Object storage",
+      "Data warehouse",
+      "Data lake",
+      "Search index",
+      "Time series DB",
+      "Files / batch",
+      "Queue",
+      "Dead-letter queue",
+      "Topic",
+      "Event stream",
+      "Event",
+      "Event bus",
+      "Webhook",
+      "Change data capture",
+      "Outbox",
+      "Outbox relay",
+      "ETL / pipeline",
+      "Schema registry"
+    ]
   }
 ]
