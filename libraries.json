@@ -7464,5 +7464,32 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Job quote flow",
+    "description": "Shapes for sketching a trade job quote: labour, materials, markup, minimum charge, total. Also markup and margin boxes. Made by Steady Trades.",
+    "authors": [
+      {
+        "name": "Steady Trades",
+        "github": "https://github.com/Goodvibes34",
+        "twitter": "",
+        "url": "https://steadytrades.usefulgoodsco.com/"
+      }
+    ],
+    "source": "goodvibes34/job-quote-flow.excalidrawlib",
+    "preview": "goodvibes34/job-quote-flow.jpg",
+    "created": "2026-12-16",
+    "updated": "2026-12-16",
+    "version": 2,
+    "itemNames": [
+      "Labour hours x rate",
+      "Materials plus markup",
+      "Subtotal",
+      "Minimum charge",
+      "Quote total",
+      "Job quote flow",
+      "Markup box",
+      "Margin box"
+    ]
   }
 ]
