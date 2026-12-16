@@ -1,0 +1,190 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "app://obsidian.md",
+  "libraryItems": [
+    {
+      "status": "published",
+      "elements": [
+        {
+          "id": "kdsosEiWw_LixboXcfep_",
+          "type": "line",
+          "x": 226.53042867716113,
+          "y": -419.5337094992994,
+          "width": 20.974542093196533,
+          "height": 40,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 4,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "aS",
+          "roundness": null,
+          "seed": 1411798489,
+          "version": 694,
+          "versionNonce": 678776887,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1797384558541,
+          "created": 1797383819199,
+          "link": null,
+          "locked": false,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -9.597540457092322,
+              4.460248289508911
+            ],
+            [
+              10.180835243098699,
+              11.220369418934581
+            ],
+            [
+              -10.497786351120311,
+              18.075407386542395
+            ],
+            [
+              10.476755742076222,
+              23.92817675292133
+            ],
+            [
+              -10.141467983377083,
+              30.240315847172724
+            ],
+            [
+              7.659612300911988,
+              34.90250841675061
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "startBinding": null,
+          "endBinding": null,
+          "startArrowhead": null,
+          "endArrowhead": null,
+          "polygon": false,
+          "hasTextLink": false
+        }
+      ],
+      "id": "s7ScoS93hQlWuBR8v0GLa",
+      "created": 1797386150232,
+      "name": "resistor"
+    },
+    {
+      "status": "published",
+      "elements": [
+        {
+          "id": "p68P1O94",
+          "type": "diamond",
+          "x": 92.09169499947552,
+          "y": -424.30049188616124,
+          "width": 68.27793938309242,
+          "height": 87.86783067737625,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 4,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "aL",
+          "roundness": null,
+          "seed": 773245529,
+          "version": 256,
+          "versionNonce": 2069128119,
+          "isDeleted": false,
+          "boundElements": [
+            {
+              "id": "CvSnOAKb",
+              "type": "arrow"
+            }
+          ],
+          "updated": 1797384558541,
+          "created": 1797383776047,
+          "link": null,
+          "locked": false,
+          "hasTextLink": false
+        },
+        {
+          "id": "CvSnOAKb",
+          "type": "arrow",
+          "x": 128.0579011864731,
+          "y": -397.55419881002115,
+          "width": 0,
+          "height": 35.147132270950465,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 4,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "aP",
+          "roundness": null,
+          "seed": 1566447417,
+          "version": 230,
+          "versionNonce": 1084019927,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1797384558541,
+          "created": 1797383795232,
+          "link": null,
+          "locked": false,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              35.147132270950465
+            ]
+          ],
+          "startBinding": {
+            "elementId": "p68P1O94",
+            "mode": "inside",
+            "fixedPoint": [
+              0.5267617404971633,
+              0.30439232276422395
+            ]
+          },
+          "endBinding": {
+            "elementId": "p68P1O94",
+            "mode": "inside",
+            "fixedPoint": [
+              0.5267617404971633,
+              0.7043923227642238
+            ]
+          },
+          "startArrowhead": null,
+          "endArrowhead": "arrow",
+          "elbowed": false,
+          "hasTextLink": false
+        }
+      ],
+      "id": "xGRxRTRmwGmy5lwGBJsBr",
+      "created": 1797386133248,
+      "name": "Depend Current Source"
+    }
+  ]
+}
