@@ -1,0 +1,90 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "app://obsidian.md",
+  "libraryItems": [
+    {
+      "id": "I34_bxaptXgtErDu8PT6U",
+      "status": "published",
+      "elements": [
+        {
+          "id": "2X97RSDu",
+          "type": "rectangle",
+          "x": -800,
+          "y": 900,
+          "width": 100,
+          "height": 30,
+          "angle": 0,
+          "strokeColor": "#9c36b5",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b0L",
+          "roundness": null,
+          "seed": 721917082,
+          "version": 19,
+          "versionNonce": 1066338010,
+          "isDeleted": false,
+          "boundElements": [
+            {
+              "type": "text",
+              "id": "ZwK0uIp6"
+            }
+          ],
+          "updated": 1797565447098,
+          "created": 1797565376394,
+          "link": null,
+          "locked": false
+        },
+        {
+          "id": "ZwK0uIp6",
+          "type": "text",
+          "x": -793.5679626464844,
+          "y": 905,
+          "width": 87.13592529296875,
+          "height": 20,
+          "angle": 0,
+          "strokeColor": "#ffffff",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b0LG",
+          "roundness": null,
+          "seed": 1964198298,
+          "version": 32,
+          "versionNonce": 319308570,
+          "isDeleted": false,
+          "boundElements": null,
+          "updated": 1797565450795,
+          "created": 1797565439266,
+          "locked": false,
+          "text": "Predictions",
+          "rawText": "Predictions",
+          "fontSize": 16,
+          "baseFontSize": null,
+          "fontFamily": 5,
+          "textAlign": "center",
+          "verticalAlign": "middle",
+          "containerId": "2X97RSDu",
+          "originalText": "Predictions",
+          "autoResize": true,
+          "lineHeight": 1.25,
+          "labelPosition": null,
+          "hasTextLink": false
+        }
+      ],
+      "created": 1797565459004,
+      "name": "predictions"
+    }
+  ]
+}
