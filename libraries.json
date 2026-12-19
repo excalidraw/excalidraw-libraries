@@ -7464,5 +7464,30 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Paymos Crypto Payment Flows",
+    "description": "Six publication-ready architecture diagrams for crypto payment integrations: Hosted Checkout, HMAC-SHA256 request signing, webhook verification & replay defense, 9-state invoice lifecycle, payment channel deposits, and withdrawal & refund settlement with RFC 9457 error handling.",
+    "authors": [
+      {
+        "name": "Paymos Labs",
+        "github": "https://github.com/Paymos-labs",
+        "twitter": "",
+        "url": "https://paymos.io"
+      }
+    ],
+    "source": "paymos-labs/paymos-payment-flows.excalidrawlib",
+    "preview": "paymos-labs/paymos-payment-flows.png",
+    "created": "2026-12-19",
+    "updated": "2026-12-19",
+    "version": 2,
+    "itemNames": [
+      "Hosted Checkout Flow",
+      "HMAC-SHA256 Request Signing Pipeline",
+      "Webhook Verification & Replay Defense",
+      "Invoice State Machine (9 Canonical Statuses)",
+      "Payment Channel Deposit Flow",
+      "Withdrawal & Refund Settlement Flow"
+    ]
   }
 ]
