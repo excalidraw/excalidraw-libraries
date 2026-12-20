@@ -1,0 +1,172 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "libraryItems": [
+    {
+      "id": "ckf-lib-mxvjsffn",
+      "status": "published",
+      "type": "excalidrawlib",
+      "version": 2,
+      "name": "Cookie Clicker Free UI Kit",
+      "elements": [
+        {
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "#a5d8ff",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "version": 2,
+          "versionNonce": 122769143,
+          "isDeleted": false,
+          "updated": 1797753097118,
+          "link": null,
+          "locked": false,
+          "id": "libRect0000000000000001",
+          "type": "rectangle",
+          "x": 80,
+          "y": 80,
+          "width": 220,
+          "height": 140,
+          "roundness": {
+            "type": 3
+          },
+          "seed": 111111,
+          "boundElements": [
+            {
+              "id": "libText0000000000000001",
+              "type": "text"
+            }
+          ],
+          "index": "a0",
+          "created": null
+        },
+        {
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "version": 2,
+          "versionNonce": 1281916921,
+          "isDeleted": false,
+          "updated": 1797753097118,
+          "link": null,
+          "locked": false,
+          "id": "libText0000000000000001",
+          "type": "text",
+          "x": 110,
+          "y": 120,
+          "width": 160,
+          "height": 25,
+          "roundness": null,
+          "seed": 222222,
+          "text": "Hello from Cookie Clicker Free",
+          "originalText": "Hello from Cookie Clicker Free",
+          "fontSize": 20,
+          "fontFamily": 5,
+          "textAlign": "left",
+          "verticalAlign": "top",
+          "containerId": "libRect0000000000000001",
+          "lineHeight": 1.25,
+          "baseline": 18,
+          "boundElements": [],
+          "index": "a1",
+          "created": null,
+          "autoResize": true,
+          "labelPosition": null,
+          "baseFontSize": null
+        },
+        {
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "version": 2,
+          "versionNonce": 1817860119,
+          "isDeleted": false,
+          "updated": 1797753097118,
+          "link": null,
+          "locked": false,
+          "id": "libArrow000000000000001",
+          "type": "arrow",
+          "x": 320,
+          "y": 150,
+          "width": 140,
+          "height": 0,
+          "roundness": {
+            "type": 2
+          },
+          "seed": 333333,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              140,
+              0
+            ]
+          ],
+          "lastCommittedPoint": null,
+          "startBinding": null,
+          "endBinding": null,
+          "startArrowhead": null,
+          "endArrowhead": "arrow",
+          "boundElements": [],
+          "index": "a2",
+          "created": null
+        },
+        {
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "#ffec99",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 1,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "version": 2,
+          "versionNonce": 1596463321,
+          "isDeleted": false,
+          "updated": 1797753097118,
+          "link": null,
+          "locked": false,
+          "id": "libEllipse00000000000001",
+          "type": "ellipse",
+          "x": 500,
+          "y": 100,
+          "width": 120,
+          "height": 100,
+          "roundness": {
+            "type": 2
+          },
+          "seed": 444444,
+          "boundElements": [],
+          "index": "a3",
+          "created": null,
+          "arc": null
+        }
+      ],
+      "created": 1797753120961
+    }
+  ]
+}
