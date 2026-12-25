@@ -7464,5 +7464,31 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Receipts and Invoices",
+    "description": "Hand-drawn receipt and invoice shapes: a thermal store receipt, a restaurant receipt with tip, an invoice page, a PAID stamp, a barcode strip, a line item row and a totals block. The sample data is made up and the math adds up. Handy for sketching checkout flows, POS screens and billing diagrams. Made by ReceiptEdit, a free receipt maker and invoice generator.",
+    "authors": [
+      {
+        "name": "ReceiptEdit",
+        "github": "https://github.com/receiptedit",
+        "twitter": "",
+        "url": "https://receiptedit.com"
+      }
+    ],
+    "source": "receiptedit/receipts-and-invoices.excalidrawlib",
+    "preview": "receiptedit/receipts-and-invoices.jpg",
+    "created": "2026-12-25",
+    "updated": "2026-12-25",
+    "version": 2,
+    "itemNames": [
+      "Thermal store receipt",
+      "Restaurant receipt with tip",
+      "Invoice page",
+      "PAID stamp",
+      "Barcode strip",
+      "Line item row",
+      "Totals block"
+    ]
   }
 ]
