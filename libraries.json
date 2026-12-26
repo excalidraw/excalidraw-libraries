@@ -7464,5 +7464,38 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "System Design Icons",
+    "description": "14 hand-drawn components for architecture diagrams, including API gateways, load balancers, caches, databases, message queues and rate limiters. Each icon is grouped for easy placement and fully editable.",
+    "authors": [
+      {
+        "name": "forkbearer",
+        "github": "https://github.com/forkbearer",
+        "twitter": "",
+        "url": "https://forkbearer-icon-library.samareddyofficial.workers.dev/"
+      }
+    ],
+    "source": "forkbearer/system-design-icons.excalidrawlib",
+    "preview": "forkbearer/system-design-icons.jpg",
+    "created": "2026-12-26",
+    "updated": "2026-12-26",
+    "version": 2,
+    "itemNames": [
+      "Object Storage",
+      "Database",
+      "Redis",
+      "Amazon S3",
+      "Load Balancer",
+      "Application Server",
+      "API Gateway",
+      "Message Queue",
+      "Worker",
+      "CDN",
+      "DNS",
+      "Client",
+      "Generic Cache",
+      "Rate Limiter"
+    ]
   }
 ]
