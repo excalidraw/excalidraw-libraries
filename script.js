@@ -425,3 +425,23 @@ document.addEventListener("click", (event) => {
     }
   }
 });
+
+const backToTopButton = document.getElementById("back-to-top");
+if (backToTopButton) {
+  const toggleBackToTop = () => {
+    const scrollTop = Math.max(
+      window.scrollY || 0,
+      document.documentElement.scrollTop || 0,
+      document.body.scrollTop || 0,
+    );
+    backToTopButton.classList.toggle("is-hidden", scrollTop <= 300);
+  };
+
+  window.addEventListener("scroll", toggleBackToTop, { passive: true });
+  document.body.addEventListener("scroll", toggleBackToTop, { passive: true });
+
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    document.body.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
