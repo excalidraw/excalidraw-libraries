@@ -7464,5 +7464,40 @@
       "Network Chart",
       "Data Viz Fairy Credit"
     ]
+  },
+  {
+    "name": "Paper and Envelope Sizes",
+    "description": "16 print formats drawn to one scale (2 px = 1 mm): A2 to A6, DL flyer, US Letter, Legal and Tabloid, business cards for Europe, the US and Japan, and DL, C5, C6 and No. 10 envelopes. Sheets and cards show the trimmed edge in black, the bleed in red and the safe area in blue.",
+    "authors": [
+      {
+        "name": "ArteonTools",
+        "github": "",
+        "twitter": "",
+        "url": "https://arteontools.com"
+      }
+    ],
+    "source": "arteontools/paper-and-envelope-sizes.excalidrawlib",
+    "preview": "arteontools/paper-and-envelope-sizes.jpg",
+    "created": "2027-01-01",
+    "updated": "2027-01-01",
+    "version": 2,
+    "itemNames": [
+      "A2 (420 × 594 mm)",
+      "A3 (297 × 420 mm)",
+      "A4 (210 × 297 mm)",
+      "A5 (148 × 210 mm)",
+      "A6 (105 × 148 mm)",
+      "DL flyer (99 × 210 mm)",
+      "US Letter (8.5 × 11 in)",
+      "US Legal (8.5 × 14 in)",
+      "US Tabloid (11 × 17 in)",
+      "Business card, Europe (85 × 55 mm)",
+      "Business card, US (3.5 × 2 in)",
+      "Business card, Japan (91 × 55 mm)",
+      "DL envelope (220 × 110 mm)",
+      "C5 envelope (229 × 162 mm)",
+      "C6 envelope (162 × 114 mm)",
+      "No. 10 envelope, US (9.5 × 4.125 in)"
+    ]
   }
 ]
